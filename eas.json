@@ -1,0 +1,45 @@
+{
+    "cli": {
+        "version": ">= 14.1.1"
+    },
+    "build": {
+        "development": {
+            "developmentClient": true,
+            "distribution": "internal",
+            "android": {
+                "gradleCommand": ":app:assembleDebug"
+            },
+            "ios": {
+                "simulator": false
+            }
+        },
+        "preview": {
+            "developmentClient": false,
+            "distribution": "internal",
+            "android": {
+                "buildType": "apk"
+            },
+            "env": {
+                "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://cloud.appwrite.io/v1",
+                "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "REPLACE_WITH_EAS_SECRET",
+                "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "main",
+                "EXPO_PUBLIC_CLOUDINARY_CLOUD_NAME": "REPLACE_WITH_EAS_SECRET",
+                "EXPO_PUBLIC_CLOUDINARY_UPLOAD_PRESET": "climbly_unsigned",
+                "EXPO_PUBLIC_BACKEND_URL": "REPLACE_WITH_YOUR_DEPLOYED_BACKEND_URL"
+            }
+        },
+        "production": {
+            "env": {
+                "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://cloud.appwrite.io/v1",
+                "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "REPLACE_WITH_EAS_SECRET",
+                "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "main",
+                "EXPO_PUBLIC_CLOUDINARY_CLOUD_NAME": "REPLACE_WITH_EAS_SECRET",
+                "EXPO_PUBLIC_CLOUDINARY_UPLOAD_PRESET": "climbly_unsigned",
+                "EXPO_PUBLIC_BACKEND_URL": "REPLACE_WITH_YOUR_DEPLOYED_BACKEND_URL"
+            }
+        }
+    },
+    "submit": {
+        "production": {}
+    }
+}

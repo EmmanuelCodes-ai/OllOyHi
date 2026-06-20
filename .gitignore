@@ -1,0 +1,93 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ============================================================
+# SENSITIVE & SECRET FILES — NEVER COMMIT THESE
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+server/.env
+
+# SQLite database (contains real user data)
+server/database.sqlite
+*.sqlite
+*.db
+
+# ============================================================
+# SERVER DEBUG / TUNNEL ARTIFACTS — LOCAL ONLY
+# ============================================================
+server/cf_url.txt
+server/cf_final_url.txt
+server/cf_stable.txt
+server/final_tunnel_url.txt
+server/tunnel.txt
+server/tunnel_err.txt
+server/url.txt
+server/url_final.txt
+server/url_new.txt
+server/check_data.js
+server/fix_db.js
+server/manual_sync.js
+server/DEPLOY_ORACLE_CLOUD.md
+
+# Supabase export (may contain schema/policy secrets)
+*.csv
+
+# Lint result dumps
+lint_results.json
+
+# ============================================================
+# DEPENDENCIES
+# ============================================================
+node_modules/
+server/node_modules/
+
+# ============================================================
+# EXPO / REACT NATIVE
+# ============================================================
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build outputs
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Generated native folders (EAS manages these)
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# ============================================================
+# MACOS / WINDOWS
+# ============================================================
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# DEBUG LOGS
+# ============================================================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# ============================================================
+# TYPESCRIPT
+# ============================================================
+*.tsbuildinfo
+
+# ============================================================
+# MISC
+# ============================================================
+app-example
