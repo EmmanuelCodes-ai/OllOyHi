@@ -199,4 +199,4 @@ Rather than immediate deletion, accounts are flagged `deletion_scheduled_at`. Th
 
 ## License
 
-MIT © [Your Name]
+MIT © Emmanuel Ajokubi
